@@ -27,7 +27,7 @@ JuliaBox is a free service that allows you to run Julia code through your browse
 2. Switch to "Console" tab and paste the following command:
 
    ```shell
-   wget http://goo.gl/33jJsX > bash
+   wget http://goo.gl/... > bash
    ```
 
    This command downloads the script that installs Junet and downloads the demo files locally. This step may take a while.
