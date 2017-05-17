@@ -17,7 +17,7 @@ Julia is a high-level, high-performance dynamic programming language for numeric
 
 # Use Junet
 
-To start using Junet, you need to access an environment with Julia installed and configured. There are two options for that:
+To start using Junet, you need an access to environment with Julia installed and fully configured. There are two options for that:
 
 ### Option 1. JuliaBox
 JuliaBox is a free service that allows you to run Julia code through your browser. This is the fastest way to get started and is preferred for this demo session. However, it's not suitable for serious work: since JuliaBox is a free service, the execution times tend to be rather long. Also, serious workloads are discouraged since all code runs for free on public servers.
