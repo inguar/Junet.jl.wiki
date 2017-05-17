@@ -27,7 +27,7 @@ JuliaBox is a free service that allows you to run Julia code through your browse
 2. Switch to "Console" tab and paste the following command:
 
    ```shell
-   wget http://goo.gl/... > bash
+   source <(curl -s https://goo.gl/PCUnQP)
    ```
 
    This command downloads the script that installs Junet and downloads the demo files locally. This step may take a while.
@@ -59,5 +59,4 @@ You can install Julia and Junet on your own computer or server. This is a more t
 4. Run the Jupyter Notebook
 
    In your terminal, type `jupyter notebook` to run it. A browser window will open and you will be able to create and open the notebooks. You can download the notebooks specially prepared for this demo session from `https://github.com/inguar/Junet-demos`.
-
 
