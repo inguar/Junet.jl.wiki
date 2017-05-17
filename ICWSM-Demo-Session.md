@@ -34,7 +34,7 @@ JuliaBox is a free service that allows you to run Julia code through your browse
 
 3. You're all set!
 
-   Switch back to "Jupyter" tab and open the "Junet demos" folder. You can open any of the files inside, run their code, and see what happens.
+   Switch back to "Jupyter" tab and open the "Junet demos" folder. You can open any of the files inside, run their code, and see the output.
 
 ### Option 2. Local installation
 You can install Julia and Junet on your own computer or server. This is a more time-consuming way, but it imposes no limitations the on workloads you can run.
